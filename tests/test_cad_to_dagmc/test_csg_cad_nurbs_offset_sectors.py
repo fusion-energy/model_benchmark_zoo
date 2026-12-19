@@ -6,13 +6,9 @@ import pytest
 kwargs_options = [{'meshing_backend': 'gmsh',
         'min_mesh_size': 0.01,
         'max_mesh_size': 0.5},
-        # Skipped rather than xfail: the mesher does not fail on this model
-        # but runs for many minutes, refining the curved B-spline faces of
-        # the turned shell. Remove the skip once cad-to-dagmc-mesher meshes it.
-        pytest.param({'meshing_backend': 'cad-to-dagmc-mesher',
+        {'meshing_backend': 'cad-to-dagmc-mesher',
         'tolerance': 0.01,
-        'angular_tolerance': 0.2,},
-        marks=pytest.mark.skip(reason="cad-to-dagmc-mesher runs for many minutes on the curved B-spline faces of the turned shell")),]
+        'angular_tolerance': 0.2,},]
 
 @pytest.mark.parametrize('kwargs', kwargs_options)
 def test_compare(kwargs):
