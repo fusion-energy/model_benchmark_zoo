@@ -37,6 +37,8 @@ from model_benchmark_zoo import (
     TruncatedCone,
     NurbsTruncatedCone,
     NurbsCylinder,
+    NurbsOffsetBlocks,
+    NurbsOffsetSectors,
     Ellipsoid,
     Hyperboloid,
     Paraboloid,
@@ -209,6 +211,16 @@ GEOMETRIES = {
     "NurbsCylinder": (
         NurbsCylinder,
         "nurbs_cylinder.png",
+        {"position": (12, 18, 15), "dolly": 0.95},
+    ),
+    "NurbsOffsetBlocks": (
+        NurbsOffsetBlocks,
+        "nurbs_offset_blocks.png",
+        {"position": (40, 25, 30), "focal_point": (7.5, 7.5, 10), "dolly": 0.95},
+    ),
+    "NurbsOffsetSectors": (
+        NurbsOffsetSectors,
+        "nurbs_offset_sectors.png",
         {"position": (12, 18, 15), "dolly": 0.95},
     ),
     "Ellipsoid": (
