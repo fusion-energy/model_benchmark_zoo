@@ -66,6 +66,7 @@ from model_benchmark_zoo import (
     ThinWalledCylinder,
     ThinWalledBox,
     SphereWithMultipleHoles,
+    SphereWithUnequalHoles,
     OverlappingSpheres,
     TangentSpheres,
     EccentricNestedCylinders,
@@ -73,6 +74,7 @@ from model_benchmark_zoo import (
     CrossJunction,
     ToroidalSector,
     PipeElbow,
+    FluidFilledPipe,
     PebbleBedCell,
     Capsule,
     Ogive,
@@ -358,6 +360,11 @@ GEOMETRIES = {
         "sphere_with_multiple_holes.png",
         {"position": (5, 15, 25), "dolly": 0.95},
     ),
+    "SphereWithUnequalHoles": (
+        SphereWithUnequalHoles,
+        "sphere_with_unequal_holes.png",
+        {"position": (20, 5, 20), "dolly": 0.95},
+    ),
     "OverlappingSpheres": (
         OverlappingSpheres,
         "overlapping_spheres.png",
@@ -392,6 +399,11 @@ GEOMETRIES = {
         PipeElbow,
         "pipe_elbow.png",
         {"position": (15, 20, 12), "dolly": 1.3},
+    ),
+    "FluidFilledPipe": (
+        FluidFilledPipe,
+        "fluid_filled_pipe.png",
+        {"position": (3, 4, 20), "dolly": 1.3},
     ),
     "PebbleBedCell": (
         PebbleBedCell,
