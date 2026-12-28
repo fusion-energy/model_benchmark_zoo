@@ -49,6 +49,7 @@ from .thin_walled_cylinder import *
 from .thin_walled_box import *
 from .partially_embedded_sphere import *
 from .sphere_with_multiple_holes import *
+from .sphere_with_unequal_holes import *
 from .overlapping_spheres import *
 from .tangent_spheres import *
 from .eccentric_nested_cylinders import *
@@ -56,6 +57,7 @@ from .cylinder_tangent_in_bore import *
 from .cross_junction import *
 from .toroidal_sector import *
 from .pipe_elbow import *
+from .fluid_filled_pipe import *
 from .pebble_bed_cell import *
 from .capsule import *
 from .ogive import *
