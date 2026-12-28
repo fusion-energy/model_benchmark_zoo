@@ -3,9 +3,12 @@ from model_benchmark_zoo.comparison import assert_tally_agreement, read_tally
 import openmc
 import pytest
 
+# The fluid has a radius of 0.9, so a max_mesh_size of 0.5 leaves only about a
+# dozen facets around it and its flux falls 2.3% short of the CSG result.
+# Refining to 0.1 brings that to within 0.1%.
 kwargs_options = [{'meshing_backend': 'gmsh',
         'min_mesh_size': 0.01,
-        'max_mesh_size': 0.5},
+        'max_mesh_size': 0.1},
         {'meshing_backend': 'cad-to-dagmc-mesher',
         'tolerance': 0.01,
         'angular_tolerance': 0.2,},]

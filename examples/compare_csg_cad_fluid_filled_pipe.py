@@ -61,7 +61,7 @@ common_geometry_object.export_h5m_file_with_cad_to_dagmc(
     filename='fluid_filled_pipe.h5m',
     material_tags=['1', '2'],
     min_mesh_size=0.01,
-    max_mesh_size=0.5
+    max_mesh_size=0.1
 )
 dag_model = common_geometry_object.dagmc_model(
     h5m_filename='fluid_filled_pipe.h5m',
