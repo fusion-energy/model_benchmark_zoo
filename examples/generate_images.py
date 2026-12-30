@@ -60,6 +60,7 @@ from model_benchmark_zoo import (
     RevolvedSphereInBox,
     ChamferedBox,
     HexagonalPrism,
+    RuledTwistedBar,
     Pyramid,
     SteppedCylinder,
     SteppedCorner,
@@ -329,6 +330,11 @@ GEOMETRIES = {
         HexagonalPrism,
         "hexagonal_prism.png",
         {"position": (10, 15, 12), "dolly": 0.95},
+    ),
+    "RuledTwistedBar": (
+        RuledTwistedBar,
+        "ruled_twisted_bar.png",
+        {"position": (40, 30, 35), "dolly": 0.95},
     ),
     "Pyramid": (
         Pyramid,
