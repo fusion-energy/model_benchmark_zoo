@@ -41,6 +41,7 @@ from .cylinder_tangent_to_plate import *
 from .sphere_in_box import *
 from .revolved_sphere_in_box import *
 from .chamfered_box import *
+from .filleted_block import *
 from .hexagonal_prism import *
 from .pyramid import *
 from .stepped_cylinder import *
