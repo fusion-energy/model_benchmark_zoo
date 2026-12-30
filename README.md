@@ -97,6 +97,7 @@ The table below lists every model with details of each model. The combined colle
 | <p align="center"><img src="images/t_shaped.png" alt="T-shaped solid" width="100"></p> | T-shaped solid | 1 | Single non-convex body with two sharp 90-degree re-entrant corners |
 | <p align="center"><img src="images/cross_shaped.png" alt="Cross-shaped solid" width="100"></p> | Cross-shaped solid | 1 | Single non-convex body with four sharp 90-degree re-entrant corners |
 | <p align="center"><img src="images/hexagonal_prism.png" alt="Hexagonal prism" width="100"></p> | Hexagonal prism | 1 | Non-90-degree planar edge angles; 120-degree junctions between flat faces |
+| <p align="center"><img src="images/ruled_twisted_bar.png" alt="Ruled twisted bar" width="100"></p> | Ruled twisted bar | 1 | Four saddle shaped faces (hyperbolic paraboloids), each bounded by straight edges alone; a face sized by its edges comes out as two flat triangles |
 | <p align="center"><img src="images/chamfered_box.png" alt="Chamfered box" width="100"></p> | Chamfered box | 1 | Angled planar chamfer faces at non-90-degree edge intersections |
 | <p align="center"><img src="images/cylinder.png" width="100"></p> | Cylinder | 1 | Single curvature surface; baseline for cylindrical faceting accuracy |
 | <p align="center"><img src="images/scaled_cylinder.png" alt="Scaled cylinder" width="100"></p> | Scaled cylinder | 1 | One shape emitted at any absolute size; separates genuine geometry failures from coupling to the mesher's absolute length settings |

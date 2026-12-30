@@ -42,6 +42,7 @@ from .sphere_in_box import *
 from .revolved_sphere_in_box import *
 from .chamfered_box import *
 from .hexagonal_prism import *
+from .ruled_twisted_bar import *
 from .pyramid import *
 from .stepped_cylinder import *
 from .stepped_corner import *
