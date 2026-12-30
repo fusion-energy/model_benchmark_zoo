@@ -48,6 +48,7 @@ from model_benchmark_zoo import (
     ThinPlate,
     LargePlanarFace,
     PerforatedPlate,
+    PinholeDuct,
     ThinWalledSphere,
     Wedge,
     DihedralWedge,
@@ -279,6 +280,11 @@ GEOMETRIES = {
         PerforatedPlate,
         "perforated_plate.png",
         {"position": (12, 18, 28), "dolly": 0.95},
+    ),
+    "PinholeDuct": (
+        PinholeDuct,
+        "pinhole_duct.png",
+        {"position": (60, 80, 70), "dolly": 0.95},
     ),
     "ThinWalledSphere": (
         ThinWalledSphere,
