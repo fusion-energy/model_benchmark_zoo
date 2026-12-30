@@ -52,6 +52,7 @@ from .sphere_with_multiple_holes import *
 from .sphere_with_unequal_holes import *
 from .overlapping_spheres import *
 from .tangent_spheres import *
+from .cone_touching_plate import *
 from .eccentric_nested_cylinders import *
 from .cylinder_tangent_in_bore import *
 from .cross_junction import *

@@ -69,6 +69,7 @@ from model_benchmark_zoo import (
     SphereWithUnequalHoles,
     OverlappingSpheres,
     TangentSpheres,
+    ConeTouchingPlate,
     EccentricNestedCylinders,
     CylinderTangentInBore,
     CrossJunction,
@@ -374,6 +375,11 @@ GEOMETRIES = {
         TangentSpheres,
         "tangent_spheres.png",
         {"position": (0, 35, 12), "view_up": (0, 0, 1), "dolly": 0.95},
+    ),
+    "ConeTouchingPlate": (
+        ConeTouchingPlate,
+        "cone_touching_plate.png",
+        {"position": (18, 22, 12), "dolly": 0.95},
     ),
     "EccentricNestedCylinders": (
         EccentricNestedCylinders,
