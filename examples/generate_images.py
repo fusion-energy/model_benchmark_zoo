@@ -75,6 +75,7 @@ from model_benchmark_zoo import (
     ToroidalSector,
     PipeElbow,
     FluidFilledPipe,
+    SerpentineChannel,
     PebbleBedCell,
     Capsule,
     Ogive,
@@ -404,6 +405,11 @@ GEOMETRIES = {
         FluidFilledPipe,
         "fluid_filled_pipe.png",
         {"position": (3, 4, 20), "dolly": 1.3},
+    ),
+    "SerpentineChannel": (
+        SerpentineChannel,
+        "serpentine_channel.png",
+        {"position": (12, -18, 25), "dolly": 0.95},
     ),
     "PebbleBedCell": (
         PebbleBedCell,
