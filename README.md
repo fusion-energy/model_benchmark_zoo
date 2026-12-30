@@ -104,6 +104,7 @@ The table below lists every model with details of each model. The combined colle
 | <p align="center"><img src="images/thin_gap.png" alt="Thin gap" width="100"></p> | Thin gap | 2 | Two cuboids separated by narrow void gap; thin-slit meshing and streaming path fidelity |
 | <p align="center"><img src="images/thin_plate.png" alt="Thin plate" width="100"></p> | Thin plate | 1 | High aspect ratio (20:1); thin-wall volume meshing with very few layers through thickness |
 | <p align="center"><img src="images/large_planar_face.png" alt="Large planar face" width="100"></p> | Large planar face | 1 | Flat faces spanning 100 target edge lengths; a planar face has no curvature to size triangles by, so it is triangulated as coarsely as its boundary allows however fine an edge length is requested |
+| <p align="center"><img src="images/perforated_plate.png" alt="Perforated plate" width="100"></p> | Perforated plate | 1 | Planar faces with a hundred inner loops each and narrow ligaments between them |
 | <p align="center"><img src="images/tetrahedral.png" width="100"></p> | Tetrahedron | 1 | Acute edges and vertices; mesh quality at sharp corners of a simplex |
 | <p align="center"><img src="images/cuboid.png" width="100"></p> | Cuboid | 1 | All-planar baseline; tests basic flat-face meshing and 90-degree edges |
 

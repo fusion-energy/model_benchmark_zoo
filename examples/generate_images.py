@@ -45,6 +45,7 @@ from model_benchmark_zoo import (
     EllipticCylinder,
     ThinPlate,
     LargePlanarFace,
+    PerforatedPlate,
     ThinWalledSphere,
     Wedge,
     DihedralWedge,
@@ -254,6 +255,11 @@ GEOMETRIES = {
         LargePlanarFace,
         "large_planar_face.png",
         {"position": (60, 80, 45), "dolly": 0.95},
+    ),
+    "PerforatedPlate": (
+        PerforatedPlate,
+        "perforated_plate.png",
+        {"position": (12, 18, 28), "dolly": 0.95},
     ),
     "ThinWalledSphere": (
         ThinWalledSphere,
