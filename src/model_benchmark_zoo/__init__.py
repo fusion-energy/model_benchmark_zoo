@@ -71,6 +71,7 @@ from .annular_sector import *
 from .meeting_wedges import *
 from .hexagonal_lattice_cell import *
 from .fuel_pin_cell import *
+from .nearly_touching_spheres import *
 from .cladded_plate import *
 from .thin_gap import *
 from .cylindrical_intersection import *
