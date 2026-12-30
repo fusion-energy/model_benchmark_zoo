@@ -33,6 +33,7 @@ from model_benchmark_zoo import (
     BoxWithSphericalCavity,
     NotchedBox,
     ThreeTouchingCuboids,
+    RotatedTileLayers,
     Hemisphere,
     Pipe,
     TruncatedCone,
@@ -203,6 +204,11 @@ GEOMETRIES = {
         ThreeTouchingCuboids,
         "three_touching_cuboids.png",
         {"position": (15, -12, 18), "dolly": 0.95},
+    ),
+    "RotatedTileLayers": (
+        RotatedTileLayers,
+        "rotated_tile_layers.png",
+        {"position": (12, 16, 16), "dolly": 0.95},
     ),
     "Hemisphere": (
         Hemisphere,
