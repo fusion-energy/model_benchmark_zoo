@@ -68,6 +68,7 @@ from .pebble_bed_cell import *
 from .capsule import *
 from .ogive import *
 from .annular_sector import *
+from .meeting_wedges import *
 from .hexagonal_lattice_cell import *
 from .fuel_pin_cell import *
 from .cladded_plate import *

@@ -56,6 +56,7 @@ from model_benchmark_zoo import (
     LShaped,
     TShaped,
     CrossShaped,
+    MeetingWedges,
     CylinderInBox,
     CylinderTangentToPlate,
     SphereInBox,
@@ -297,6 +298,11 @@ GEOMETRIES = {
         ConcentricCylinders,
         "concentric_cylinders.png",
         {"position": (15, 20, 18), "dolly": 0.95},
+    ),
+    "MeetingWedges": (
+        MeetingWedges,
+        "meeting_wedges.png",
+        {"position": (10, 14, 16), "dolly": 0.95},
     ),
     "TJunction": (
         TJunction,
