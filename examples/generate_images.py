@@ -60,6 +60,7 @@ from model_benchmark_zoo import (
     DistantSphereInBox,
     RevolvedSphereInBox,
     ChamferedBox,
+    FilletedBlock,
     HexagonalPrism,
     RuledTwistedBar,
     Pyramid,
@@ -331,6 +332,11 @@ GEOMETRIES = {
     "ChamferedBox": (
         ChamferedBox,
         "chamfered_box.png",
+        {"position": (15, 20, 12), "dolly": 0.95},
+    ),
+    "FilletedBlock": (
+        FilletedBlock,
+        "filleted_block.png",
         {"position": (15, 20, 12), "dolly": 0.95},
     ),
     "HexagonalPrism": (
