@@ -63,6 +63,7 @@ from .cross_junction import *
 from .toroidal_sector import *
 from .pipe_elbow import *
 from .fluid_filled_pipe import *
+from .serpentine_channel import *
 from .pebble_bed_cell import *
 from .capsule import *
 from .ogive import *
