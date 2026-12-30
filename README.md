@@ -33,6 +33,7 @@ The table below lists every model with details of each model. The combined colle
 |---|---|---|---|
 | <p align="center"><img src="images/serpentine_channel.png" alt="Serpentine channel" width="225"></p> | Serpentine channel | 2 | One long, thin solid of cylinders and half tori joined tangentially, its whole wall shared with the block around it |
 | <p align="center"><img src="images/armoured_torus.png" alt="Armoured torus" width="225"></p> | Armoured torus | 2 | Doubly curved layer a hundred times thinner than its minor radius (0.1 to 10); facets sized by the radius alone sag right through it |
+| <p align="center"><img src="images/orange.png" alt="Orange" width="225"></p> | Orange | 2 | Ten segments that narrow to a point at each end of the axis they share, inside a thin peel that touches all of them |
 | <p align="center"><img src="images/blanket_module.png" alt="Blanket module" width="225"></p> | Blanket module | 3 | Nested box shells with cylindrical coolant channel; multi-body imprint of curved and planar regions |
 | <p align="center"><img src="images/nestedtorus.png" width="225"></p> | Nested tori | 4 | Double curvature with concentric toroidal shells requiring imprint and merge |
 | <p align="center"><img src="images/fluid_filled_pipe.png" alt="Fluid filled pipe" width="225"></p> | Fluid filled pipe | 2 | Long, thin-walled pipe (400:1 length to wall) and the fluid in it; tetrahedra in the wall need the bore refined, and the fluid has to share that refinement |

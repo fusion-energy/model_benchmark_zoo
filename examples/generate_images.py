@@ -23,6 +23,7 @@ from model_benchmark_zoo import (
     TwoTouchingCuboids,
     Circulartorus,
     Nestedtorus,
+    Orange,
     ArmouredTorus,
     Ellipticaltorus,
     SimpleTokamak,
@@ -106,7 +107,7 @@ from model_benchmark_zoo import (
 )
 
 # Each entry: (class, output_filename, camera_kwargs)
-# camera_kwargs: position, focal_point, view_up, dolly
+# camera_kwargs: position, focal_point, view_up, dolly, and colors to use instead of COLORS
 GEOMETRIES = {
     "Cuboid": (
         Cuboid,
@@ -162,6 +163,15 @@ GEOMETRIES = {
         ArmouredTorus,
         "armoured_torus.png",
         {"position": (50, 60, 50), "dolly": 0.95},
+    ),
+    "Orange": (
+        Orange,
+        "orange.png",
+        {
+            "position": (8, 12, 20),
+            "dolly": 1.5,
+            "colors": [(1.0, 0.65, 0.15), (1.0, 0.5, 0.05)] * 5 + [(1.0, 0.75, 0.4)],
+        },
     ),
     "Ellipticaltorus": (
         Ellipticaltorus,
@@ -673,9 +683,10 @@ def generate_image(name, geometry_cls, filename, camera_kwargs, output_dir):
         print("FAILED: no shapes extracted from assembly")
         return False
 
+    colors = camera_kwargs.get("colors", COLORS)
     actors = []
     for i, shape in enumerate(shapes):
-        color = COLORS[i % len(COLORS)]
+        color = colors[i % len(colors)]
         try:
             actor = shape_to_actor(shape, color)
             actors.append(actor)
