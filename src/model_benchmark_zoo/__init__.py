@@ -76,3 +76,4 @@ from .divertor_monoblock import *
 from .blanket_module import *
 from .two_annular_sectors import *
 from .large_planar_face import *
+from .perforated_plate import *
