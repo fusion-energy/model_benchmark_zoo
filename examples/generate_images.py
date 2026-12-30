@@ -57,6 +57,7 @@ from model_benchmark_zoo import (
     CylinderInBox,
     CylinderTangentToPlate,
     SphereInBox,
+    DistantSphereInBox,
     RevolvedSphereInBox,
     ChamferedBox,
     HexagonalPrism,
@@ -315,6 +316,11 @@ GEOMETRIES = {
         SphereInBox,
         "sphere_in_box.png",
         {"position": (15, 20, 12), "dolly": 0.95},
+    ),
+    "DistantSphereInBox": (
+        DistantSphereInBox,
+        "distant_sphere_in_box.png",
+        {"position": (10015, 10020, 10012), "dolly": 0.95},
     ),
     "RevolvedSphereInBox": (
         RevolvedSphereInBox,
