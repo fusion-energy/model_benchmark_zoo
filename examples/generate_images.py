@@ -61,6 +61,7 @@ from model_benchmark_zoo import (
     SphereInBox,
     DistantSphereInBox,
     RevolvedSphereInBox,
+    PartiallyEmbeddedSphere,
     ChamferedBox,
     FilletedBlock,
     HexagonalPrism,
@@ -170,7 +171,7 @@ GEOMETRIES = {
     "Oktavian": (
         Oktavian,
         "oktavian.png",
-        {"position": (25, 30, 20), "dolly": 0.95},
+        {"position": (25, 30, 20), "view_up": (-1, 0.6, 0), "dolly": 1.3},
     ),
     "Tetrahedral": (
         Tetrahedral,
@@ -342,6 +343,11 @@ GEOMETRIES = {
         "revolved_sphere_in_box.png",
         {"position": (15, 20, 12), "dolly": 0.95},
     ),
+    "PartiallyEmbeddedSphere": (
+        PartiallyEmbeddedSphere,
+        "partially_embedded_sphere.png",
+        {"position": (15, 20, 12), "dolly": 0.95},
+    ),
     "ChamferedBox": (
         ChamferedBox,
         "chamfered_box.png",
@@ -430,17 +436,17 @@ GEOMETRIES = {
     "ToroidalSector": (
         ToroidalSector,
         "toroidal_sector.png",
-        {"position": (15, 20, 12), "dolly": 1.3},
+        {"position": (15, 20, 20), "dolly": 0.95},
     ),
     "PipeElbow": (
         PipeElbow,
         "pipe_elbow.png",
-        {"position": (15, 20, 12), "dolly": 1.3},
+        {"position": (15, 20, 20), "dolly": 0.95},
     ),
     "FluidFilledPipe": (
         FluidFilledPipe,
         "fluid_filled_pipe.png",
-        {"position": (3, 4, 20), "dolly": 1.3},
+        {"position": (100, 60, 30), "view_up": (0, 0, 1), "dolly": 0.95},
     ),
     "SerpentineChannel": (
         SerpentineChannel,
@@ -548,7 +554,11 @@ def shape_to_actor(shape, color, opacity=0.85):
         tmpfile = f.name
 
     try:
-        exporters.exportVTP(shape, tmpfile)
+        # fine enough that curved edges look smooth at full size
+        tolerance = 2e-4 * shape.BoundingBox().DiagonalLength
+        exporters.exportVTP(
+            shape, tmpfile, tolerance=tolerance, angularTolerance=0.05
+        )
 
         reader = vtk.vtkXMLPolyDataReader()
         reader.SetFileName(tmpfile)
@@ -561,12 +571,13 @@ def shape_to_actor(shape, color, opacity=0.85):
         actor.SetMapper(mapper)
         actor.GetProperty().SetColor(*color)
         actor.GetProperty().SetOpacity(opacity)
+        actor.GetProperty().SetLineWidth(4)
         return actor
     finally:
         os.remove(tmpfile)
 
 
-def render_png(actors, output_path, camera_kwargs, size=(400, 400)):
+def render_png(actors, output_path, camera_kwargs, size=(1600, 1600)):
     """Render a list of VTK actors to a PNG file."""
     renderer = vtk.vtkRenderer()
     for actor in actors:
@@ -588,6 +599,7 @@ def render_png(actors, output_path, camera_kwargs, size=(400, 400)):
 
     render_window = vtk.vtkRenderWindow()
     render_window.SetOffScreenRendering(1)
+    render_window.SetMultiSamples(8)
     render_window.SetSize(*size)
     render_window.AddRenderer(renderer)
     render_window.Render()
