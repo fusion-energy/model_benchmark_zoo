@@ -75,6 +75,7 @@ from model_benchmark_zoo import (
     SphereWithUnequalHoles,
     OverlappingSpheres,
     TangentSpheres,
+    NearlyTouchingSpheres,
     ConeTouchingPlate,
     EccentricNestedCylinders,
     CylinderTangentInBore,
@@ -402,6 +403,11 @@ GEOMETRIES = {
         SphereWithUnequalHoles,
         "sphere_with_unequal_holes.png",
         {"position": (20, 5, 20), "dolly": 0.95},
+    ),
+    "NearlyTouchingSpheres": (
+        NearlyTouchingSpheres,
+        "nearly_touching_spheres.png",
+        {"position": (20, 12, 4), "dolly": 0.95},
     ),
     "OverlappingSpheres": (
         OverlappingSpheres,
