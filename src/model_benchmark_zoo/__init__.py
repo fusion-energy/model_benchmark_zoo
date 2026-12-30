@@ -74,6 +74,7 @@ from .cladded_plate import *
 from .thin_gap import *
 from .cylindrical_intersection import *
 from .cubic_lattice import *
+from .rotated_tile_layers import *
 from .divertor_monoblock import *
 from .blanket_module import *
 from .two_annular_sectors import *
