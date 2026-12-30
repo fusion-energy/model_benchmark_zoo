@@ -23,6 +23,7 @@ from model_benchmark_zoo import (
     TwoTouchingCuboids,
     Circulartorus,
     Nestedtorus,
+    ArmouredTorus,
     Ellipticaltorus,
     SimpleTokamak,
     Oktavian,
@@ -149,6 +150,11 @@ GEOMETRIES = {
         Nestedtorus,
         "nestedtorus.png",
         {"position": (15, 20, 12), "dolly": 0.95},
+    ),
+    "ArmouredTorus": (
+        ArmouredTorus,
+        "armoured_torus.png",
+        {"position": (50, 60, 50), "dolly": 0.95},
     ),
     "Ellipticaltorus": (
         Ellipticaltorus,

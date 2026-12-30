@@ -32,6 +32,7 @@ The table below lists every model with details of each model. The combined colle
 | <p align="center"><img src="images/blanket_module.png" alt="Blanket module" width="100"></p> | Blanket module | 3 | Nested box shells with cylindrical coolant channel; multi-body imprint of curved and planar regions |
 | <p align="center"><img src="images/simpletokamak.png" width="100"></p> | Simplified tokamak | 2 | Multi-body with nested curved shells and cylindrical penetration |
 | <p align="center"><img src="images/nestedtorus.png" width="100"></p> | Nested tori | 4 | Double curvature with concentric toroidal shells requiring imprint and merge |
+| <p align="center"><img src="images/armoured_torus.png" alt="Armoured torus" width="100"></p> | Armoured torus | 2 | Doubly curved layer a hundred times thinner than its minor radius (0.1 to 10); facets sized by the radius alone sag right through it |
 | <p align="center"><img src="images/cubic_lattice.png" alt="Cubic lattice" width="100"></p> | Cubic lattice | 2 | Eight-sphere 2×2×2 array in a cube; multi-body curved-to-planar imprinting at 8 locations |
 | <p align="center"><img src="images/pebble_bed_cell.png" alt="Pebble bed cell" width="100"></p> | Pebble bed cell | 4 | Multiple spheres inside a box; multi-body curved-to-planar imprinting with N pebbles |
 | <p align="center"><img src="images/oktavian.png" width="100"></p> | Oktavian sphere | 2 | Nested spherical and cylindrical regions with complex boolean intersections |
