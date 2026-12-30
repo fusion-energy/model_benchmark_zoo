@@ -10,6 +10,12 @@ class PinholeDuct(BaseCommonGeometryObject):
     working to the size of the shield can lose it or turn it into a slit, and the
     volume of the shield would not show it. The transport does: neutrons sent
     down the hole reach the detector only if it is open all the way.
+
+    The Gmsh backend of cad_to_dagmc fails on this model. Its sizes are for the model
+    as a whole, too large for the duct. It either stops with an error about duplicate
+    triangles or, with some values of ``mesh_algorithm``, writes a mesh with triangles
+    across the duct, in which particles are lost. Gmsh itself can mesh the duct when
+    ``Mesh.MeshSizeFromCurvature`` is set, which cad_to_dagmc has no argument for.
     """
 
     def __init__(self, shield_width=50, shield_thickness=50, duct_diameter=0.01,

@@ -3,13 +3,13 @@ from model_benchmark_zoo.comparison import assert_tally_agreement, read_tally
 import openmc
 import pytest
 
-# Gmsh is given one range of sizes for the whole model. A size small enough for the
-# duct is far too small for the shield, and with a larger one the duct's wall has too
-# few triangles to be a surface.
+# Gmsh needs Mesh.MeshSizeFromCurvature to put enough triangles round the duct, and
+# cad_to_dagmc has no argument for it. The README and the model's docstring say so.
+# This test is strict, so it fails, and all three want changing, once Gmsh passes.
 kwargs_options = [pytest.param({'meshing_backend': 'gmsh',
         'min_mesh_size': 0.001,
         'max_mesh_size': 5}, marks=pytest.mark.xfail(strict=True, raises=Exception,
-        reason='no single size range suits both the duct and the shield')),
+        reason='the Gmsh backend of cad_to_dagmc does not refine the duct')),
         {'meshing_backend': 'cad-to-dagmc-mesher',
         'tolerance': 0.01,
         'angular_tolerance': 0.2,},]
