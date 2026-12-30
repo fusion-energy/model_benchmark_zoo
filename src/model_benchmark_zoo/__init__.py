@@ -59,6 +59,7 @@ from .tangent_spheres import *
 from .cone_touching_plate import *
 from .eccentric_nested_cylinders import *
 from .cylinder_tangent_in_bore import *
+from .o_ring_in_groove import *
 from .cross_junction import *
 from .toroidal_sector import *
 from .pipe_elbow import *

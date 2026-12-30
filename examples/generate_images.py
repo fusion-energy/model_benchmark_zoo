@@ -82,6 +82,7 @@ from model_benchmark_zoo import (
     ConeTouchingPlate,
     EccentricNestedCylinders,
     CylinderTangentInBore,
+    ORingInGroove,
     CrossJunction,
     ToroidalSector,
     PipeElbow,
@@ -451,6 +452,11 @@ GEOMETRIES = {
         CylinderTangentInBore,
         "cylinder_tangent_in_bore.png",
         {"position": (12, 16, 22), "dolly": 0.9},
+    ),
+    "ORingInGroove": (
+        ORingInGroove,
+        "o_ring_in_groove.png",
+        {"position": (14, 20, 16), "dolly": 1.2},
     ),
     "CrossJunction": (
         CrossJunction,
